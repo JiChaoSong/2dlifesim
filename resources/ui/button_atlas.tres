@@ -1,0 +1,8 @@
+[gd_resource type="AtlasTexture" format=3 uid="uid://dh1hyhgidp6yp"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_0mui2"]
+load_path = "res://.godot/imported/tilemap.png-cc54adafb85d770760bc0268fc94ca9e.ctex"
+
+[resource]
+atlas = SubResource("CompressedTexture2D_0mui2")
+region = Rect2(51, 34, 16, 16)

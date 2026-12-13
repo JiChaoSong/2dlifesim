@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://es1jjojsv5wt"]
+
+[ext_resource type="Texture2D" uid="uid://dlv8r40o8jehn" path="res://icon_small.svg" id="1_igh86"]
+[ext_resource type="Script" uid="uid://cqb7p2ct0vfmo" path="res://scripts/world/world_manager.gd" id="1_m7akf"]
+
+[node name="WorldManager" type="Node2D" unique_id=2023855062]
+script = ExtResource("1_m7akf")
+
+[node name="GhostSprite" type="Sprite2D" parent="." unique_id=1375556907]
+visible = false
+modulate = Color(1, 1, 1, 0)
+z_index = 100
+texture = ExtResource("1_igh86")
+
+[node name="PlacedItems" type="Node2D" parent="." unique_id=1096112101]

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="FurnitureCatalogData" format=3 uid="uid://qwh1bgc2ctk4"]
+
+[ext_resource type="Script" uid="uid://btv8wmhgo4xjj" path="res://scripts/world/furniture_item.gd" id="1_jk4mt"]
+[ext_resource type="Script" uid="uid://cxj7birewn57b" path="res://scripts/world/furniture_catalog_data.gd" id="2_cvfa1"]
+[ext_resource type="Resource" uid="uid://b7cgis3gt1mn1" path="res://resources/items/barrel.tres" id="2_hvnrm"]
+[ext_resource type="Resource" uid="uid://s5o6iewfn7ms" path="res://resources/items/bed.tres" id="3_1w5ox"]
+[ext_resource type="Resource" uid="uid://b3ynpvwun1csu" path="res://resources/items/chest_wooden.tres" id="4_pbs3h"]
+
+[resource]
+script = ExtResource("2_cvfa1")
+furniture_items = Array[ExtResource("1_jk4mt")]([ExtResource("2_hvnrm"), ExtResource("3_1w5ox"), ExtResource("4_pbs3h")])
+metadata/_custom_type_script = "uid://cxj7birewn57b"

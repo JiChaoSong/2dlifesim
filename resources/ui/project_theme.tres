@@ -1,0 +1,23 @@
+[gd_resource type="Theme" format=3 uid="uid://c216dh0l0d8mw"]
+
+[ext_resource type="StyleBox" uid="uid://cll2h6fslsugv" path="res://resources/ui/button_disabled_stylebox.tres" id="1_hqqn1"]
+[ext_resource type="StyleBox" uid="uid://chyf133gxeq1f" path="res://resources/ui/button_normal_stylebox.tres" id="2_jdndm"]
+[ext_resource type="StyleBox" uid="uid://cstvkwf1e6jio" path="res://resources/ui/button_hover_stylebox.tres" id="3_co3xv"]
+[ext_resource type="StyleBox" uid="uid://dy8c746nmvhg0" path="res://resources/ui/button_pressed_stylebox.tres" id="4_1dp07"]
+[ext_resource type="StyleBox" uid="uid://d0xbcl450v3f6" path="res://resources/ui/panel_stylebox.tres" id="5_grs5e"]
+
+[resource]
+Button/colors/font_color = Color(0.13333334, 0.13333334, 0.13333334, 1)
+Button/colors/font_disabled_color = Color(0.08627451, 0.08627451, 0.08627451, 1)
+Button/colors/font_focus_color = Color(0.13333334, 0.13333334, 0.13333334, 1)
+Button/colors/font_hover_color = Color(0.13333334, 0.13333334, 0.13333334, 1)
+Button/colors/font_hover_pressed_color = Color(0.13333334, 0.13333334, 0.13333334, 1)
+Button/colors/font_pressed_color = Color(0.13333334, 0.13333334, 0.13333334, 1)
+Button/styles/disabled = ExtResource("1_hqqn1")
+Button/styles/focus = ExtResource("2_jdndm")
+Button/styles/hover = ExtResource("3_co3xv")
+Button/styles/normal = ExtResource("2_jdndm")
+Button/styles/pressed = ExtResource("4_1dp07")
+Label/colors/font_color = Color(0.13333334, 0.13333334, 0.13333334, 1)
+Panel/styles/panel = ExtResource("5_grs5e")
+PanelContainer/styles/panel = ExtResource("5_grs5e")

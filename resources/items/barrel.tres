@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="FurnitureItem" format=3 uid="uid://b7cgis3gt1mn1"]
+
+[ext_resource type="Script" uid="uid://btv8wmhgo4xjj" path="res://scripts/world/furniture_item.gd" id="1_2nt00"]
+[ext_resource type="Texture2D" uid="uid://dh6rp30p88doy" path="res://assets/tiles/roguelikeSheet_transparent.png" id="2_ee4tb"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ee4tb"]
+atlas = ExtResource("2_ee4tb")
+region = Rect2(391, 0, 16, 16)
+
+[resource]
+script = ExtResource("1_2nt00")
+id = "barrel"
+label = "Barrel"
+texture = SubResource("AtlasTexture_ee4tb")
+metadata/_custom_type_script = "uid://btv8wmhgo4xjj"
